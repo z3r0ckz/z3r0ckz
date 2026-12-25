@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-mf1492"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/z3r0ckz?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" /></a>
+  <a href="https://www.linkedin.com/in/luis-mf1492"><img src="iconos/linkedin.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;<a href="https://www.linkedin.com/in/luis-mf1492">LinkedIn</a>&nbsp;&nbsp;
+  <a href="https://github.com/z3r0ckz?tab=repositories"><img src="iconos/github.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;<a href="https://github.com/z3r0ckz?tab=repositories">Repositorios</a>&nbsp;&nbsp;
 </p>
 
 ## 🛠️ Herramientas
