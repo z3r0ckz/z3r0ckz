@@ -1,7 +1,7 @@
 <h1 align="center">Hola 👋, soy Luis Martinez</h1>
 
 <p align="center">
-  <b>Analista de automatización</b> · Pruebas web, APIs y RPA<br />
+  <b>Automatización</b> · Pruebas web, APIs y RPA<br />
   📍 Texcoco, México
 </p>
 
