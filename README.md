@@ -12,32 +12,35 @@
 
 ## 🛠️ Herramientas
 
-**Automatización de pruebas**
-
-<p>
-  <a href="https://www.selenium.dev/"><img src="iconos/selenium.svg" width="48" height="48" alt="Selenium" title="Selenium" /></a>&nbsp;&nbsp;
-  <a href="https://playwright.dev/"><img src="iconos/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright" /></a>&nbsp;&nbsp;
-  <a href="https://robotframework.org/"><img src="iconos/robotframework.svg" width="48" height="48" alt="Robot Framework" title="Robot Framework" /></a>&nbsp;&nbsp;
-  <a href="https://cucumber.io/"><img src="iconos/cucumber.svg" width="48" height="48" alt="Cucumber" title="Cucumber" /></a>&nbsp;&nbsp;
-  <a href="https://www.postman.com/"><img src="iconos/postman.svg" width="48" height="48" alt="Postman" title="Postman" /></a>&nbsp;&nbsp;
-</p>
-
-**RPA**
-
-<p>
-  <a href="https://www.uipath.com/"><img src="iconos/uipath.svg" width="48" height="48" alt="UiPath" title="UiPath" /></a>&nbsp;&nbsp;
-  <a href="https://www.automationanywhere.com/"><img src="iconos/automation-anywhere.svg" width="48" height="48" alt="Automation Anywhere" title="Automation Anywhere" /></a>&nbsp;&nbsp;
-  <a href="https://rocketbot.com/"><img src="iconos/rocketbot.svg" width="48" height="48" alt="Rocketbot" title="Rocketbot" /></a>&nbsp;&nbsp;
-</p>
-
-**Lenguajes**
-
-<p>
-  <a href="https://www.java.com/es/"><img src="iconos/java.svg" width="48" height="48" alt="Java" title="Java" /></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img src="iconos/python.svg" width="48" height="48" alt="Python" title="Python" /></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img src="iconos/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="iconos/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>&nbsp;&nbsp;
-</p>
+<table>
+  <tr>
+    <td><b>Pruebas</b></td>
+    <td>
+      <a href="https://www.selenium.dev/"><img src="iconos/selenium.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Selenium&nbsp;
+      <a href="https://playwright.dev/"><img src="iconos/playwright.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Playwright&nbsp;
+      <a href="https://robotframework.org/"><img src="iconos/robotframework.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Robot&nbsp;Framework&nbsp;
+      <a href="https://cucumber.io/"><img src="iconos/cucumber.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Cucumber&nbsp;
+      <a href="https://www.postman.com/"><img src="iconos/postman.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Postman&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>RPA</b></td>
+    <td>
+      <a href="https://www.uipath.com/"><img src="iconos/uipath.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;UiPath&nbsp;
+      <a href="https://www.automationanywhere.com/"><img src="iconos/automation-anywhere.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Automation&nbsp;Anywhere&nbsp;
+      <a href="https://rocketbot.com/"><img src="iconos/rocketbot.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Rocketbot&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Lenguajes</b></td>
+    <td>
+      <a href="https://www.java.com/es/"><img src="iconos/java.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Java&nbsp;
+      <a href="https://www.python.org/"><img src="iconos/python.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;Python&nbsp;
+      <a href="https://www.typescriptlang.org/"><img src="iconos/typescript.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;TypeScript&nbsp;
+      <a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="iconos/javascript.svg" width="24" height="24" align="absmiddle" alt="" /></a>&nbsp;JavaScript&nbsp;
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Proyectos destacados
 
