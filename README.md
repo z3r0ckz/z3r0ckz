@@ -15,28 +15,28 @@
 **Automatización de pruebas**
 
 <p>
-  <a href="https://www.selenium.dev/"><img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" /></a>
-  <a href="https://playwright.dev/"><img src="https://img.shields.io/badge/Playwright-2B7D3C?style=for-the-badge" alt="Playwright" /></a>
-  <a href="https://robotframework.org/"><img src="https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" alt="Robot Framework" /></a>
-  <a href="https://cucumber.io/"><img src="https://img.shields.io/badge/Cucumber-23823A?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" /></a>
-  <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /></a>
+  <a href="https://www.selenium.dev/"><img src="iconos/selenium.svg" width="48" height="48" alt="Selenium" title="Selenium" /></a>&nbsp;&nbsp;
+  <a href="https://playwright.dev/"><img src="iconos/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright" /></a>&nbsp;&nbsp;
+  <a href="https://robotframework.org/"><img src="iconos/robotframework.svg" width="48" height="48" alt="Robot Framework" title="Robot Framework" /></a>&nbsp;&nbsp;
+  <a href="https://cucumber.io/"><img src="iconos/cucumber.svg" width="48" height="48" alt="Cucumber" title="Cucumber" /></a>&nbsp;&nbsp;
+  <a href="https://www.postman.com/"><img src="iconos/postman.svg" width="48" height="48" alt="Postman" title="Postman" /></a>&nbsp;&nbsp;
 </p>
 
 **RPA**
 
 <p>
-  <a href="https://www.uipath.com/"><img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath" /></a>
-  <a href="https://www.automationanywhere.com/"><img src="https://img.shields.io/badge/Automation_Anywhere-C2410C?style=for-the-badge" alt="Automation Anywhere" /></a>
-  <a href="https://rocketbot.com/es/"><img src="https://img.shields.io/badge/Rocketbot-C8102E?style=for-the-badge" alt="Rocketbot" /></a>
+  <a href="https://www.uipath.com/"><img src="iconos/uipath.svg" width="48" height="48" alt="UiPath" title="UiPath" /></a>&nbsp;&nbsp;
+  <a href="https://www.automationanywhere.com/"><img src="iconos/automation-anywhere.svg" width="48" height="48" alt="Automation Anywhere" title="Automation Anywhere" /></a>&nbsp;&nbsp;
+  <a href="https://rocketbot.com/"><img src="iconos/rocketbot.svg" width="48" height="48" alt="Rocketbot" title="Rocketbot" /></a>&nbsp;&nbsp;
 </p>
 
 **Lenguajes**
 
 <p>
-  <a href="https://www.java.com/es/"><img src="https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+  <a href="https://www.java.com/es/"><img src="iconos/java.svg" width="48" height="48" alt="Java" title="Java" /></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/"><img src="iconos/python.svg" width="48" height="48" alt="Python" title="Python" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/"><img src="iconos/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript"><img src="iconos/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>&nbsp;&nbsp;
 </p>
 
 ## 🚀 Proyectos destacados
